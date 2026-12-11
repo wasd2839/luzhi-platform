@@ -1,0 +1,15 @@
+{
+  "name": "luzhi-platform",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js --local",
+    "key:create": "node scripts/key.js create",
+    "key:list": "node scripts/key.js list",
+    "key:revoke": "node scripts/key.js revoke"
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>噜之开发</title>
+  <style>svg{fill:#171717}@media(prefers-color-scheme:dark){svg{fill:#fafafa}}</style>
+  <path fill-rule="evenodd" d="M3 5.4 Q3 2 5.8 3.7 L14.2 9 Q20 7.7 25.2 9 L33.5 4 Q36.1 2.5 36.3 5.5 L37 18.2 Q37.7 32.5 25.4 32.5 H19 L11.2 37.3 Q9.8 38.1 9.9 36.5 L10.1 31.7 Q3 29.6 3 21 Z M10.1 16.6 L12.8 14 L19.1 20.1 L12.7 26.4 L10 23.7 L14 20.1 Z M21 22.4 H30.2 V26 H21 Z"/>
+</svg>

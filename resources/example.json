@@ -1,0 +1,20 @@
+{
+  "id": "ui.example-notice",
+  "section": "ui",
+  "stack": "vanilla",
+  "name": "示例通知",
+  "group": "通知提示",
+  "summary": "用于验证本地资源导入的示例。",
+  "version": "1.0.0",
+  "tags": [
+    "HTML"
+  ],
+  "usage": "将 HTML 放在需要提示文字的位置。",
+  "files": [
+    {
+      "path": "notice.html",
+      "language": "html",
+      "content": "<p role=\"status\">资源加载成功。</p>"
+    }
+  ]
+}
